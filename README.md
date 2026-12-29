@@ -21,9 +21,10 @@ python3 -m http.server 8009 --bind 127.0.0.1
 
 ## Публикация
 
-Планируемый адрес сайта на GitHub Pages: https://vxseq.github.io/
-Сайт пока проверен локально.
+- GitHub Pages: https://vxseq.github.io/
+- Netlify: https://clinquant-rabanadas-b4f75f.netlify.app/
+- Репозиторий: https://github.com/vxseq/vxseq.github.io
 
-Для публикации из main в настройках Pages нужно выбрать GitHub Actions.
-Файл .github/workflows/pages.yml описывает автоматическое обновление
-сайта. Для Netlify достаточно загрузить папку со статическими файлами.
+После отправки изменений в main сайт на GitHub Pages обновляется
+автоматически. Шаги описаны в .github/workflows/pages.yml.
+На Netlify я загрузил файлы вручную.
