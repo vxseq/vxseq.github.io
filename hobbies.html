@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Мои увлечения в свободное время. Галерея с играми и музыкой, которую я слушаю.">
+    <title>Увлечения | Николай Литовка</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav aria-label="Главное меню">
+            <a class="logo" href="index.html">Николай Литовка</a>
+            <button type="button" class="burger" aria-controls="menu" aria-expanded="false">
+                <span aria-hidden="true"></span>Меню
+            </button>
+            <ul id="menu">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="about.html">Обо мне</a></li>
+                <li><a href="friends.html">Друзья</a></li>
+                <li><a href="hobbies.html" aria-current="page">Увлечения</a></li>
+                <li><a href="group.html">Группа</a></li>
+            </ul>
+            <button type="button" id="theme">Тёмная тема</button>
+        </nav>
+    </header>
+    <main>
+        <h1>Мои увлечения</h1>
+        <section class="slider panel" aria-label="Галерея увлечений">
+            <img id="large" src="imagesl/IMG_5051.JPG" alt="Shadow Fiend из Dota 2">
+            <div class="slides">
+                <button id="back">Назад</button>
+                <strong id="caption" aria-live="polite"></strong>
+                <button id="next">Вперёд</button>
+            </div>
+            <div class="thumbs">
+                <button><img src="imagesl/IMG_5051.JPG" alt="Компьютерные игры"></button>
+                <button><img src="imagesl/IMG_5052.PNG" alt="Музыка"></button>
+            </div>
+        </section>
+
+        <div class="table-scroll reveal" tabindex="0" role="region" aria-label="Чем занимаюсь в свободное время">
+            <table>
+                <caption>Чем занимаюсь в свободное время</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Название</th>
+                        <th scope="col">Описание</th>
+                        <th scope="col">Оценка</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Игры</th>
+                        <td>Играю с друзьями в Dota 2</td>
+                        <td>9 из 10</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Музыка</th>
+                        <td>Слушаю треки на SoundCloud</td>
+                        <td>10 из 10</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <th scope="row" colspan="2">Всего увлечений</th>
+                        <td>2</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </div>
+    </main>
+    <footer>
+        <span>ПИЖ-б-о-26-1</span>
+        <time id="clock"></time>
+        <a href="https://gitflic.ru/user/vxseq">Мои проекты на GitFlic</a>
+    </footer>
+</body>
+</html>

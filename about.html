@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Что я изучаю в СКФУ. Немного обо мне и таблица моих навыков в HTML, CSS, C++ и Python.">
+    <title>Обо мне | Николай Литовка</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav aria-label="Главное меню">
+            <a class="logo" href="index.html">Николай Литовка</a>
+            <button type="button" class="burger" aria-controls="menu" aria-expanded="false">
+                <span aria-hidden="true"></span>Меню
+            </button>
+            <ul id="menu">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="about.html" aria-current="page">Обо мне</a></li>
+                <li><a href="friends.html">Друзья</a></li>
+                <li><a href="hobbies.html">Увлечения</a></li>
+                <li><a href="group.html">Группа</a></li>
+            </ul>
+            <button type="button" id="theme">Тёмная тема</button>
+        </nav>
+    </header>
+    <main>
+        <h1>Обо мне</h1>
+        <div class="bio">
+            <img src="imagesl/IMG_3375.jpg" alt="Фотография с моделью самолёта">
+            <div>
+                <p>Меня зовут Николай Литовка. Учусь на программной инженерии в СКФУ.</p>
+                <p id="details" hidden>На занятиях по алгоритмам я пишу на C++, а на фронтенде учусь верстать сайты. Этот сайт делаю по частям на лабораторных.</p>
+                <button aria-controls="details" aria-expanded="false">Показать подробности</button>
+            </div>
+        </div>
+
+        <div class="table-scroll reveal" tabindex="0" role="region" aria-label="Мои навыки">
+            <table>
+                <caption>Мои навыки</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Навык</th>
+                        <th scope="col">Уровень</th>
+                        <th scope="col">Год освоения</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">HTML</th>
+                        <td>Средний</td>
+                        <td>2026</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">CSS</th>
+                        <td>Средний</td>
+                        <td>2026</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">C++</th>
+                        <td>Базовый</td>
+                        <td>2026</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Python</th>
+                        <td>Базовый</td>
+                        <td>2026</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <th scope="row" colspan="2">Всего навыков</th>
+                        <td>4</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </div>
+    </main>
+    <footer>
+        <span>ПИЖ-б-о-26-1</span>
+        <time id="clock"></time>
+        <a href="https://gitflic.ru/user/vxseq">Мои проекты на GitFlic</a>
+    </footer>
+</body>
+</html>

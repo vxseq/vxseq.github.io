@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Мои друзья, фотографии и таблица с примерами контактов. В список можно добавить новое имя.">
+    <title>Друзья | Николай Литовка</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav aria-label="Главное меню">
+            <a class="logo" href="index.html">Николай Литовка</a>
+            <button type="button" class="burger" aria-controls="menu" aria-expanded="false">
+                <span aria-hidden="true"></span>Меню
+            </button>
+            <ul id="menu">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="about.html">Обо мне</a></li>
+                <li><a href="friends.html" aria-current="page">Друзья</a></li>
+                <li><a href="hobbies.html">Увлечения</a></li>
+                <li><a href="group.html">Группа</a></li>
+            </ul>
+            <button type="button" id="theme">Тёмная тема</button>
+        </nav>
+    </header>
+    <main>
+        <h1>Мои друзья</h1>
+        <button id="add-friend" aria-controls="friend-form" aria-expanded="false">Добавить друга</button>
+        <form id="friend-form" class="inline" hidden>
+            <label for="friend">Имя друга</label>
+            <input id="friend" maxlength="35" placeholder="Введи имя" required>
+            <button>Подтвердить</button>
+        </form>
+        <ul class="gallery" aria-live="polite">
+            <li><img src="imagesl/IMG_3397.jpg" alt="Гоша">Гоша</li>
+            <li><img src="imagesl/IMG_3684.jpg" alt="Рома">Рома</li>
+            <li><img src="imagesl/IMG_5036.jpg" alt="Олег">Олег</li>
+        </ul>
+
+        <div class="table-scroll reveal" tabindex="0" role="region" aria-label="Контакты друзей">
+            <table>
+                <caption>Контакты друзей</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Имя</th>
+                        <th scope="col">Телефон</th>
+                        <th scope="col">Email</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Гоша</th>
+                        <td>+7 (000) 000-00-01</td>
+                        <td>gosha@example.com</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Рома</th>
+                        <td>+7 (000) 000-00-02</td>
+                        <td>roma@example.com</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Олег</th>
+                        <td>+7 (000) 000-00-03</td>
+                        <td>oleg@example.com</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <th scope="row" colspan="2">Всего контактов</th>
+                        <td id="contacts">3</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </div>
+        <p class="note">Номера телефонов и почта приведены для примера.</p>
+    </main>
+    <footer>
+        <span>ПИЖ-б-о-26-1</span>
+        <time id="clock"></time>
+        <a href="https://gitflic.ru/user/vxseq">Мои проекты на GitFlic</a>
+    </footer>
+</body>
+</html>

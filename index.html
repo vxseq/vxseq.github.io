@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Личный сайт Николая Литовки, студента СКФУ. Учёба на программной инженерии, увлечения и расписание группы ПИЖ-б-о-26-1.">
+    <meta http-equiv="Content-Security-Policy" content="form-action 'none'">
+    <title>Главная | Николай Литовка</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav aria-label="Главное меню">
+            <a class="logo" href="index.html">Николай Литовка</a>
+            <button type="button" class="burger" aria-controls="menu" aria-expanded="false">
+                <span aria-hidden="true"></span>Меню
+            </button>
+            <ul id="menu">
+                <li><a href="index.html" aria-current="page">Главная</a></li>
+                <li><a href="about.html">Обо мне</a></li>
+                <li><a href="friends.html">Друзья</a></li>
+                <li><a href="hobbies.html">Увлечения</a></li>
+                <li><a href="group.html">Группа</a></li>
+            </ul>
+            <button type="button" id="theme">Тёмная тема</button>
+        </nav>
+    </header>
+    <main>
+        <section class="intro">
+            <div>
+                <h1>Привет, я <span>Николай</span></h1>
+                <p>Учусь в СКФУ на программной инженерии. Здесь рассказываю об учёбе, друзьях и своих увлечениях.</p>
+                <button id="hello">Показать приветствие</button>
+                <a href="about.html">Больше обо мне</a>
+            </div>
+            <img src="imagesl/IMG_4793.jpg" alt="Фигура из песка на пляже">
+        </section>
+
+        <dialog aria-labelledby="welcome">
+            <h2 id="welcome">Привет!</h2>
+            <p>Рад, что ты заглянул. Здесь можно посмотреть мои фотографии и узнать, чем я увлекаюсь.</p>
+            <button id="close">Закрыть</button>
+        </dialog>
+
+        <div class="columns">
+            <div>
+                <form method="post">
+                    <fieldset>
+                        <legend>Подписка на новости</legend>
+                        <p>Введи адрес для проверки. Это учебная форма, письма не отправляются.</p>
+                        <label for="mail">Электронная почта</label>
+                        <input type="email" name="email" id="mail" required
+                               placeholder="name@example.com" autocomplete="email"
+                               aria-describedby="mail-error">
+                        <p id="mail-error" role="alert"></p>
+                        <button type="submit">Проверить почту</button>
+                    </fieldset>
+                    <p role="status"></p>
+                </form>
+
+                <aside class="reveal">
+                    <h2>ПИЖ-б-о-26-1</h2>
+                    <p>Для одногруппников</p>
+                    <a href="group.html#schedule">Расписание занятий</a>
+                    <a href="group.html#todo">Мои задачи</a>
+                    <a href="group.html#registration">Регистрация в группе</a>
+                </aside>
+            </div>
+
+            <form id="feedback" novalidate method="post">
+                <fieldset>
+                    <legend>Обратная связь</legend>
+                    <div class="pair">
+                        <div>
+                            <label for="name">Имя</label>
+                            <input id="name" name="name" type="text" required
+                                   minlength="2" maxlength="40" autocomplete="given-name">
+                        </div>
+                        <div>
+                            <label for="email">Электронная почта</label>
+                            <input id="email" name="email" type="email" required
+                                   autocomplete="email">
+                        </div>
+                    </div>
+                    <label for="subject">Тема</label>
+                    <input id="subject" name="subject" type="text" required maxlength="80">
+                    <label for="message">Сообщение</label>
+                    <textarea id="message" name="message" rows="4" required
+                              minlength="5" maxlength="1000"></textarea>
+                    <label class="choice">
+                        <input type="checkbox" id="consent" name="consent" required>
+                        Согласен на обработку данных
+                    </label>
+                    <button type="submit">Проверить сообщение</button>
+                </fieldset>
+                <p role="status"></p>
+            </form>
+        </div>
+        <p class="note">Формы работают в браузере. Введённые данные остаются на устройстве.</p>
+    </main>
+    <footer>
+        <span>ПИЖ-б-о-26-1</span>
+        <time id="clock"></time>
+        <a href="https://gitflic.ru/user/vxseq">Мои проекты на GitFlic</a>
+    </footer>
+</body>
+</html>
